@@ -234,6 +234,12 @@ https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&cust
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_ala_kon_13h_27kas_ip&secure=1
 #EXTINF:-1 tvg-id="1515854" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515854.jpg" group-title="Süper Lig 2026/2027",Çaykur Rizespor 3-2 Kasımpaşa
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_riza_kas_13h_27kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515869" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515869.jpg" group-title="Süper Lig 2026/2027",Trabzonspor 3-0 Arca Çorum FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_ts_cor_14h_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515862" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515862.jpg" group-title="Süper Lig 2026/2027",Beşiktaş 6-2 Samsunspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_bjk_sam_14h_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515865" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515865.jpg" group-title="Süper Lig 2026/2027",Gençlerbirliği 0-0 Eyüpspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_genc_eyup_14h_6ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515863" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Erzurumspor FK 2-2 Kocaelispor
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_erz_koca_6ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515866" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",İstanbul Başakşehir 2-2 Fenerbahçe
