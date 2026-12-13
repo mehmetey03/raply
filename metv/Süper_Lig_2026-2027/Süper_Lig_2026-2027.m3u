@@ -252,6 +252,12 @@ https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&cust
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_kon_gazi_5ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515864" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Galatasaray 3-2 Çaykur Rizespor
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_gs_rize_14h_4ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515871" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Çaykur Rizespor 2-0 İstanbul Başakşehir
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_rize_bas_15h_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515876" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515876.jpg" group-title="Süper Lig 2026/2027",Göztepe 3-1 Tümosan Konyaspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_goz_kon_15h_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515877" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Kocaelispor 2-1 Gençlerbirliği
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_koca_genc_13ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515873" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Eyüpspor 0-4 Galatasaray
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_eyup_gs_15h_v2_12ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515870" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515870.jpg" group-title="Süper Lig 2026/2027",Corendon Alanyaspor 1-2 Samsunspor
