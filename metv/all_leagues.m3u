@@ -9882,6 +9882,8 @@ https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&cust
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_kon_gazi_5ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515864" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Galatasaray 3-2 Çaykur Rizespor
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_gs_rize_14h_4ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515875" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Gaziantep FK 1-3 Beşiktaş
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_gazi_bjk_15h_14ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515874" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515874.jpg" group-title="Süper Lig 2026/2027",Fenerbahçe 3-1 Trabzonspor
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_fb_ts_15h_v2_13ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515871" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig 2026/2027",Çaykur Rizespor 2-0 İstanbul Başakşehir
