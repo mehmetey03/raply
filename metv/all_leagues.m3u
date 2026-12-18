@@ -9900,3 +9900,7 @@ https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&cust
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_erz_kas_12ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515878" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515878.jpg" group-title="Süper Lig 2026/2027",Arca Çorum FK 0-4 Amed Sportif Faaliyetler
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_cor_amed_11ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515879" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515879.jpg" group-title="Süper Lig 2026/2027",Amed Sportif Faaliyetler 3-0 Göztepe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_amed_goz_16h_18ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515884" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515884.jpg" group-title="Süper Lig 2026/2027",Kasımpaşa 0-0 Fenerbahçe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_kas_fb_16h_18ara_ip&secure=1
